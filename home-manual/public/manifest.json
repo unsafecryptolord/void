@@ -1,0 +1,8 @@
+{
+	"name": "Our Home Manual",
+	"short_name": "Home",
+	"start_url": "/",
+	"display": "standalone",
+	"background_color": "#fbf8f3",
+	"theme_color": "#2f6f5e"
+}
